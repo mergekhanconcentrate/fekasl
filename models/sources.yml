@@ -1,0 +1,20 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+version: 2
+sources:
+  - name: sec_raw
+    database: "{{ env_var('DBT_DBNAME') }}"
+    schema: raw
+    tables:
+      - name: sec_facts
+        description: Selected annual US-GAAP facts retrieved from SEC Company Facts.
+      - name: companies
+        description: Portfolio company reference data and SEC identifiers.
+      - name: sec_company_facts
+        description: Latest raw SEC Company Facts payload per issuer, used for ingestion freshness.
+        loaded_at_field: fetched_at
+        freshness:
+          warn_after: {count: 14, period: day}
+          error_after: {count: 30, period: day}
+      - name: fred_observations
+        description: Public FRED macroeconomic series observations.
+        loaded_at_field: fetched_at

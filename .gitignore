@@ -1,0 +1,60 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*service-account*.json
+*service_account*.json
+*client_secret*.json
+token.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python virtual environments, caches, and build artifacts
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.hypothesis/
+.mypy_cache/
+.pyright/
+.tox/
+.nox/
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+.ipynb_checkpoints/
+
+# dbt-generated files
+dbt_packages/
+target/
+logs/
+.user.yml
+
+# Temporary files and local application logs
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.orig
+*.rej
+*~
+
+# Operating-system and Office-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

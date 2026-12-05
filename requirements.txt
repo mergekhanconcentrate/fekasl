@@ -1,0 +1,8 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+requests>=2.32,<3
+psycopg[binary]>=3.2,<4
+python-dotenv>=1.0,<2
+pandas>=2.2,<4
+statsmodels>=0.14,<1
+google-api-python-client>=2.150,<3
+google-auth>=2.35,<3

@@ -1,0 +1,25 @@
+tag,metric_name,statement,metric_type,expected_unit,priority
+RevenueFromContractWithCustomerExcludingAssessedTax,revenue,income_statement,duration,USD,1
+Revenues,revenue,income_statement,duration,USD,2
+SalesRevenueNet,revenue,income_statement,duration,USD,3
+SalesRevenueGoodsNet,revenue,income_statement,duration,USD,4
+CostOfRevenue,cost_of_revenue,income_statement,duration,USD,1
+CostOfGoodsAndServicesSold,cost_of_revenue,income_statement,duration,USD,2
+CostOfGoodsSold,cost_of_revenue,income_statement,duration,USD,3
+GrossProfit,gross_profit,income_statement,duration,USD,1
+OperatingIncomeLoss,operating_income,income_statement,duration,USD,1
+NetIncomeLoss,net_income,income_statement,duration,USD,1
+ProfitLoss,net_income,income_statement,duration,USD,2
+Assets,assets,balance_sheet,instant,USD,1
+AssetsCurrent,current_assets,balance_sheet,instant,USD,1
+Liabilities,total_liabilities,balance_sheet,instant,USD,1
+LiabilitiesCurrent,current_liabilities,balance_sheet,instant,USD,1
+StockholdersEquity,equity,balance_sheet,instant,USD,1
+StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest,equity,balance_sheet,instant,USD,2
+NetCashProvidedByUsedInOperatingActivities,operating_cash_flow,cash_flow,duration,USD,1
+PaymentsToAcquirePropertyPlantAndEquipment,capex,cash_flow,duration,USD,1
+PaymentsToAcquireProductiveAssets,capex,cash_flow,duration,USD,2
+CashAndCashEquivalentsAtCarryingValue,cash,balance_sheet,instant,USD,1
+CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents,cash,balance_sheet,instant,USD,2
+EarningsPerShareDiluted,diluted_eps,income_statement,duration,USD / shares,1
+WeightedAverageNumberOfDilutedSharesOutstanding,diluted_shares,income_statement,duration,shares,1
